@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 :root {
@@ -39,11 +38,15 @@ body[dir="ltr"] {
   font-family: 'Inter', sans-serif;
 }
 
-button, input, textarea, select {
+button,
+input,
+textarea,
+select {
   font: inherit;
 }
 
-button, a {
+button,
+a {
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -175,7 +178,8 @@ button {
   z-index: 2;
 }
 
-.hero-tag, .section-tag {
+.hero-tag,
+.section-tag {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -404,6 +408,12 @@ button {
   position: relative;
   overflow: hidden;
   transition: 0.35s;
+  cursor: pointer;
+}
+
+.tool-card:focus-visible {
+  outline: 3px solid rgba(88, 119, 232, 0.45);
+  outline-offset: 4px;
 }
 
 .tool-card::after {
@@ -417,6 +427,7 @@ button {
   top: -60px;
   left: -60px;
   transition: 0.4s;
+  pointer-events: none;
 }
 
 .tool-card:hover {
@@ -589,7 +600,7 @@ button {
   position: relative;
   z-index: 1;
   background: white;
-  width: min(550px, 100%);
+  width: min(620px, 100%);
   max-height: 90vh;
   overflow-y: auto;
   border-radius: 25px;
@@ -608,6 +619,13 @@ button {
   height: 35px;
   border-radius: 50%;
   font-size: 23px;
+  z-index: 2;
+  transition: 0.2s;
+}
+
+.modal-close:hover {
+  background: #e6eaff;
+  color: var(--primary);
 }
 
 .modal h2 {
@@ -620,6 +638,111 @@ button {
   color: var(--muted);
   font-size: 13px;
   margin-bottom: 20px;
+  line-height: 1.9;
+}
+
+/* TOOL FORMS */
+
+.tool-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tool-form label {
+  font-size: 13px;
+  font-weight: 800;
+  margin-top: 8px;
+  color: var(--text);
+}
+
+.tool-form textarea,
+.tool-form input[type="text"],
+.tool-form select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fafbff;
+  color: var(--text);
+  outline: none;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.tool-form textarea {
+  min-height: 115px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.tool-form textarea:focus,
+.tool-form input[type="text"]:focus,
+.tool-form select:focus {
+  border-color: var(--primary);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(88, 119, 232, 0.09);
+}
+
+.tool-form select {
+  cursor: pointer;
+}
+
+.tool-form input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.tool-form .checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #fafbff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.checkbox-field span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.generate-btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* RESULT */
+
+.result-box {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: #f8f9ff;
+  border-radius: 15px;
+}
+
+.result-box h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.result-content {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-height: 55px;
+}
+
+.result-box .tool-link {
+  margin-top: 15px;
 }
 
 /* ANIMATIONS */
@@ -645,8 +768,15 @@ button {
 }
 
 @keyframes modalShow {
-  from { opacity: 0; transform: translateY(15px) scale(0.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* RESPONSIVE */
@@ -779,82 +909,28 @@ button {
     flex-direction: column;
   }
 
+  .modal {
+    padding: 12px;
+  }
+
   .modal-box {
     padding: 30px 22px;
+    max-height: 94vh;
+    border-radius: 20px;
+  }
+
+  .modal h2 {
+    font-size: 21px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-
-.tool-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.tool-form label {
-  font-size: 13px;
-  font-weight: 800;
-  margin-top: 8px;
-}
-
-.tool-form textarea,
-.tool-form select {
-  width: 100%;
-  padding: 13px 15px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: #fafbff;
-  color: var(--text);
-  outline: none;
-  font-size: 13px;
-}
-
-.tool-form textarea {
-  min-height: 115px;
-  resize: vertical;
-}
-
-.tool-form textarea:focus,
-.tool-form select:focus {
-  border-color: var(--primary);
-}
-
-.generate-btn {
-  width: 100%;
-  margin-top: 15px;
-}
-
-.result-box {
-  margin-top: 25px;
-  padding: 20px;
-  border: 1px solid var(--border);
-  background: #f8f9ff;
-  border-radius: 15px;
-}
-
-.result-box h3 {
-  font-size: 16px;
-  margin-bottom: 12px;
-}
-
-.result-content {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 2;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  min-height: 55px;
-}
-
-.result-box .tool-link {
-  margin-top: 15px;
 }
