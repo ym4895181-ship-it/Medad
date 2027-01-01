@@ -1,1 +1,173 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="مِداد - استوديو ذكي للكتابة وصناعة المحتوى بالذكاء الاصطناعي.">
+  <title>مِداد | Medad</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">م</span>
+      <span class="brand-name" data-t="brand">مِداد</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#home" data-t="home">الرئيسية</a>
+      <a href="#tools" data-t="tools">الأدوات</a>
+      <a href="#about" data-t="about">عن مِداد</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageToggle">EN</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-tag" data-t="heroTag">مساحتك الإبداعية للكتابة</span>
+
+        <h1 data-t="heroTitle">
+          حوّل أفكارك إلى
+          <span>محتوى يستحق أن يُقرأ.</span>
+        </h1>
+
+        <p data-t="heroText">
+          استوديو ذكي يساعدك على كتابة السكريبتات وصناعة الأفكار
+          وتجهيز محتوى احترافي بسهولة.
+        </p>
+
+        <a href="#tools" class="primary-btn" data-t="heroButton">
+          اكتشف الأدوات
+        </a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="paper paper-back"></div>
+        <div class="paper paper-middle"></div>
+
+        <div class="paper paper-main">
+          <div class="paper-top">
+            <span class="paper-dot"></span>
+            <span class="paper-dot"></span>
+            <span class="paper-dot"></span>
+          </div>
+          <div class="paper-line long"></div>
+          <div class="paper-line medium"></div>
+          <div class="paper-highlight"></div>
+          <div class="paper-line long"></div>
+          <div class="paper-line short"></div>
+          <div class="paper-line medium"></div>
+          <div class="paper-footer">Medad Studio</div>
+        </div>
+
+        <div class="floating-note note-one">✦ Ideas</div>
+        <div class="floating-note note-two">Aa</div>
+      </div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div>
+          <span class="section-tag" data-t="toolsTag">اكتشف إمكانيات مِداد</span>
+          <h2 data-t="toolsTitle">كل أدواتك الإبداعية في مكان واحد</h2>
+          <p data-t="toolsText">اختر الأداة المناسبة وابدأ في تحويل أفكارك إلى محتوى.</p>
+        </div>
+      </div>
+
+      <div class="tools-grid" id="toolsGrid">
+
+        <article class="tool-card featured">
+          <div class="tool-icon blue">✍️</div>
+          <span class="tool-label" data-t="popular">الأكثر استخدامًا</span>
+          <h3 data-t="scriptTitle">كاتب السكريبت</h3>
+          <p data-t="scriptText">حوّل فكرتك إلى سكريبت فيديو منظم وجاهز للتقديم.</p>
+          <button class="tool-link" data-tool="script" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon purple">⚡</div>
+          <h3 data-t="hookTitle">صانع الـ Hook</h3>
+          <p data-t="hookText">أنشئ افتتاحيات تجذب الانتباه من أول ثانية.</p>
+          <button class="tool-link" data-tool="hook" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon orange">💡</div>
+          <h3 data-t="ideasTitle">مولّد الأفكار</h3>
+          <p data-t="ideasText">اكتشف أفكار محتوى جديدة تناسب مجالك.</p>
+          <button class="tool-link" data-tool="ideas" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon green">🏷️</div>
+          <h3 data-t="titlesTitle">مولّد العناوين</h3>
+          <p data-t="titlesText">اكتب عناوين واضحة وجذابة لمحتواك.</p>
+          <button class="tool-link" data-tool="titles" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon pink">📱</div>
+          <h3 data-t="captionTitle">صانع الكابشن</h3>
+          <p data-t="captionText">جهّز منشورات وكابشنات مناسبة لمنصات التواصل.</p>
+          <button class="tool-link" data-tool="caption" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon yellow">✨</div>
+          <h3 data-t="rewriteTitle">تحسين النصوص</h3>
+          <p data-t="rewriteText">أعد صياغة كتاباتك وحسّن أسلوبها ووضوحها.</p>
+          <button class="tool-link" data-tool="rewrite" data-t="tryTool">جرّب الأداة ←</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-content">
+        <span class="section-tag" data-t="aboutTag">عن مِداد</span>
+        <h2 data-t="aboutTitle">فكرتك هي البداية، ومِداد يساعدك في الباقي.</h2>
+        <p data-t="aboutText">
+          مكان واحد يجمع أدوات الكتابة وصناعة المحتوى،
+          لتقضي وقتًا أقل في التحضير ووقتًا أكثر في الإبداع.
+        </p>
+      </div>
+      <div class="about-symbol">مِداد<span>✦</span></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="footer-brand">مِداد | Medad</a>
+    <p data-t="footerText">جزء من عائلة رَف الإبداعية.</p>
+    <span>© 2027 Medad</span>
+  </footer>
+
+  <div class="modal" id="toolModal">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
