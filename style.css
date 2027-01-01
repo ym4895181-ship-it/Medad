@@ -793,3 +793,68 @@ button {
   }
 }
 
+
+.tool-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tool-form label {
+  font-size: 13px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+.tool-form textarea,
+.tool-form select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fafbff;
+  color: var(--text);
+  outline: none;
+  font-size: 13px;
+}
+
+.tool-form textarea {
+  min-height: 115px;
+  resize: vertical;
+}
+
+.tool-form textarea:focus,
+.tool-form select:focus {
+  border-color: var(--primary);
+}
+
+.generate-btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.result-box {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: #f8f9ff;
+  border-radius: 15px;
+}
+
+.result-box h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.result-content {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-height: 55px;
+}
+
+.result-box .tool-link {
+  margin-top: 15px;
+}
